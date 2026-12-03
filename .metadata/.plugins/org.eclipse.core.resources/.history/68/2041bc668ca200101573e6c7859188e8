@@ -1,0 +1,33 @@
+package com.jsp;
+
+import java.util.Scanner;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ConfigurableApplicationContext;
+
+import com.jsp.dao.EmployeeDao;
+
+@SpringBootApplication
+public class S20PracticeApplication {
+
+	public static void main(String[] args) {
+		ConfigurableApplicationContext cac = SpringApplication.run(S20PracticeApplication.class, args);
+		EmployeeDao dao = cac.getBean(EmployeeDao.class);
+		
+		Scanner sc = new Scanner(System.in);
+		
+		while(true) {
+			System.out.println("1. Insert");
+			System.out.println("2. Update");
+			System.out.println("3. Delete");
+			System.out.println("4. Read");
+			
+			System.out.println();
+			System.out.print("Enter your choice : ");
+			int choice = sc.nextInt();
+		}
+		
+	}
+
+}

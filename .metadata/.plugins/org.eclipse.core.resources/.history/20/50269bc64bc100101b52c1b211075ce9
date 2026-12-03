@@ -1,0 +1,27 @@
+package com.jsp.config;
+
+import java.sql.Connection;
+import java.sql.SQLException;
+
+import org.hibernate.engine.spi.SharedSessionContractImplementor;
+import org.hibernate.id.IdentifierGenerator;
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+public class Demo implements IdentifierGenerator {
+
+	@Override
+	public Object generate(SharedSessionContractImplementor session, Object object) {
+		// TODO Auto-generated method stub
+		String pref = "S";
+		try {
+			Connection con = session.getJdbcConnectionAccess().obtainConnection();
+			
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} 
+		return null;
+	}
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;com.jsp.config.MyConfig.java&apos; to &apos;MyCustomGeneration.java&apos;&#x0D;&#x0A;- Original project: &apos;S9_CustomGeneration&apos;&#x0D;&#x0A;- Original element: &apos;com.jsp.config.MyConfig.java&apos;&#x0D;&#x0A;- Renamed element: &apos;com.jsp.config.MyCustomGeneration.java&apos;" description="Rename compilation unit &apos;MyConfig.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.jsp.config{MyConfig.java" name="MyCustomGeneration.java" references="false" stamp="1748428569769" version="1.0"/>
+</session>

@@ -1,0 +1,3 @@
+spring.application.name=SpringBoot1
+
+spring.banner.location=Banner.txt

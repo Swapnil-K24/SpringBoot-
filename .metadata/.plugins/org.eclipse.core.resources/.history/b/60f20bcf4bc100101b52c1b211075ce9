@@ -1,0 +1,41 @@
+package com.jsp.config;
+
+import java.sql.Connection;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+import org.hibernate.engine.spi.SharedSessionContractImplementor;
+import org.hibernate.id.IdentifierGenerator;
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+public class Demo implements IdentifierGenerator {
+
+    private final MyCustomIdGeneration myCustomIdGeneration;
+
+    Demo(MyCustomIdGeneration myCustomIdGeneration) {
+        this.myCustomIdGeneration = myCustomIdGeneration;
+    }
+
+	@Override
+	public Object generate(SharedSessionContractImplementor session, Object object) {
+		// TODO Auto-generated method stub
+		String pref = "S";
+		try {
+			Connection con = session.getJdbcConnectionAccess().obtainConnection();
+			Statement stm = con.createStatement();
+			ResultSet rs = stm.executeQuery("select nextval('emp_id')");
+			while(rs.next()) {
+				int suff = rs.getInt(1);
+				return pref+suff;
+			}
+			
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} 
+		return null;
+	}
+
+}

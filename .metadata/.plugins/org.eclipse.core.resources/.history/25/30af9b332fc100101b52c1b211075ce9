@@ -1,0 +1,12 @@
+package com.example;
+
+public abstract class Demo {
+	abstract static void count() {
+		System.out.println("Static method");
+	}
+	
+	public static void main(String[] args) {
+		Demo.count();
+	}
+	
+}
